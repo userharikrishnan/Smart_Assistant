@@ -1,0 +1,130 @@
+{
+  "assistant_name": "DemoWrkItm_471ae5",
+  "browser": "chrome",
+  "url": "https://dev.azure.com/Digital-Worker-Services/Bots.services",
+  "created_at": "2026-03-12T14:10:11.409254",
+  "actions": [
+    {
+      "type": "click",
+      "selectors": {
+        "id": "__bolt-ms-vss-work-web-work-hub-group-link",
+        "aria_label": "Boards",
+        "name": null,
+        "data_id": null,
+        "role": "menuitem",
+        "xpath": "//a[@id=\"__bolt-ms-vss-work-web-work-hub-group-link\"]",
+        "css_selector": "#__bolt-ms-vss-work-web-work-hub-group-link",
+        "dom_path": "body[1].div[2].div[0].div[0].div[1].div[0].div[0].div[2].div[1].div[0].a[0]",
+        "class": "hub-group navigation-element navigation-link",
+        "text_content": "Boards",
+        "tag_name": "a"
+      },
+      "timestamp": "2026-03-12T14:10:26.109190"
+    },
+    {
+      "type": "click",
+      "selectors": {
+        "id": "CommandBar2new-work-item",
+        "aria_label": null,
+        "name": "New Work Item",
+        "data_id": null,
+        "role": "menuitem",
+        "xpath": "//button[@id=\"CommandBar2new-work-item\"]",
+        "css_selector": "#CommandBar2new-work-item",
+        "dom_path": "body[1].div[2].div[0].div[0].div[1].div[1].div[1].div[0].div[0].div[0].div[1].div[1].div[1].div[0].div[0].div[0].button[0]",
+        "class": "ms-CommandBarItem-link",
+        "text_content": "New Work Item\ue70d",
+        "tag_name": "button"
+      },
+      "timestamp": "2026-03-12T14:10:29.656664"
+    },
+    {
+      "type": "click",
+      "selectors": {
+        "id": null,
+        "aria_label": "Task",
+        "name": "Task",
+        "data_id": null,
+        "role": "menuitem",
+        "xpath": "//button[@aria-label=\"Task\"]",
+        "css_selector": "button[aria-label=\"Task\"]",
+        "dom_path": "body[1].div[10].div[0].div[0].div[0].div[0].div[0].div[0].ul[0].li[4].button[0]",
+        "class": "ms-ContextualMenu-link root-62",
+        "text_content": "Task",
+        "tag_name": "button"
+      },
+      "timestamp": "2026-03-12T14:10:32.756444"
+    },
+    {
+      "type": "input",
+      "label": "Title field",
+      "selectors": {
+        "id": "__bolt-textfield-input-2",
+        "aria_label": "Title field",
+        "name": null,
+        "data_id": null,
+        "role": null,
+        "xpath": "//input[@id=\"__bolt-textfield-input-2\"]",
+        "css_selector": "#__bolt-textfield-input-2",
+        "dom_path": "body[1].div[2].div[0].div[0].div[1].div[1].div[1].div[0].div[0].div[0].div[1].div[1].div[1].div[0].div[0].div[0].input[0]",
+        "class": "bolt-textfield-input flex-grow",
+        "text_content": "",
+        "tag_name": "input"
+      },
+      "timestamp": "2026-03-12T14:10:45.476421"
+    },
+    {
+      "type": "click",
+      "selectors": {
+        "id": "__bolt-identity-picker-downdown-textfield-1",
+        "aria_label": "Assigned To",
+        "name": null,
+        "data_id": null,
+        "role": "combobox",
+        "xpath": "//input[@id=\"__bolt-identity-picker-downdown-textfield-1\"]",
+        "css_selector": "#__bolt-identity-picker-downdown-textfield-1",
+        "dom_path": "body[1].div[2].div[0].div[0].div[1].div[1].div[1].div[0].div[0].div[0].div[1].div[1].div[2].div[1].div[0].div[0].div[0].input[1]",
+        "class": "bolt-textfield-input flex-grow bolt-textfield-input-with-prefix",
+        "text_content": "",
+        "tag_name": "input"
+      },
+      "timestamp": "2026-03-12T14:10:53.786271"
+    },
+    {
+      "type": "input",
+      "label": "Description",
+      "selectors": {
+        "id": null,
+        "aria_label": "Description",
+        "name": null,
+        "data_id": null,
+        "role": "textbox",
+        "xpath": "//div[@aria-label=\"Description\"]",
+        "css_selector": "div[aria-label=\"Description\"]",
+        "dom_path": "body[1].div[2].div[0].div[0].div[1].div[1].div[1].div[0].div[0].div[0].div[2].div[1].div[0].div[1].div[0].div[0].div[0].div[0].div[0].div[1].div[0].div[0].div[0].div[0].div[0].div[0]",
+        "class": "lean-rooster rooster-editor propagate-keydown-event",
+        "text_content": "",
+        "tag_name": "div"
+      },
+      "timestamp": "2026-03-12T14:11:12.234994"
+    },
+    {
+      "type": "input",
+      "label": "Completed",
+      "selectors": {
+        "id": "__bolt-Completed-input",
+        "aria_label": null,
+        "name": null,
+        "data_id": null,
+        "role": null,
+        "xpath": "//input[@id=\"__bolt-Completed-input\"]",
+        "css_selector": "#__bolt-Completed-input",
+        "dom_path": "body[1].div[2].div[0].div[0].div[1].div[1].div[1].div[0].div[0].div[0].div[2].div[1].div[0].div[1].div[0].div[2].div[0].div[1].div[0].div[1].div[2].div[0].div[1].div[0].div[0].input[0]",
+        "class": "bolt-textfield-input flex-grow",
+        "text_content": "",
+        "tag_name": "input"
+      },
+      "timestamp": "2026-03-12T14:11:17.285033"
+    }
+  ]
+}
